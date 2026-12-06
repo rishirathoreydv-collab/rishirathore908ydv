@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rishi Yadav “Rathore” – Profile & Invite</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+:root{--bg1:#4c1d95;--bg2:#be185d;--bg3:#f97316;--card:rgba(255,255,255,.16);--bd:rgba(255,255,255,.3);--tx:#fff;--mut:rgba(255,255,255,.8);--inp:rgba(255,255,255,.2);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#0f0a2a;--bg2:#4a1239;--bg3:#7c2d12;--card:rgba(255,255,255,.08);--bd:rgba(255,255,255,.18);--inp:rgba(255,255,255,.1)}}
+:root[data-theme="dark"]{--bg1:#0f0a2a;--bg2:#4a1239;--bg3:#7c2d12;--card:rgba(255,255,255,.08);--bd:rgba(255,255,255,.18);--inp:rgba(255,255,255,.1)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;color:var(--tx);min-height:100vh;
+background:linear-gradient(135deg,var(--bg1),var(--bg2) 55%,var(--bg3));background-attachment:fixed}
+.glass{background:var(--card);border:1px solid var(--bd);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:1.25rem}
+.mut{color:var(--mut)}
+.inp{width:100%;background:var(--inp);border:1px solid var(--bd);color:var(--tx);border-radius:.75rem;padding:.7rem .9rem;outline:none}
+.inp::placeholder{color:rgba(255,255,255,.6)}
+.inp:focus{border-color:#fff}
+.inp option{color:#111}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:.75rem;padding:.75rem 1.1rem;font-weight:600;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.tab.active{background:#fff;color:#7e22ce}
+.fade{animation:fade .7s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.avatar{background:conic-gradient(from 180deg,#f97316,#ec4899,#8b5cf6,#f97316);padding:4px;border-radius:9999px}
+</style>
+</head>
+<body>
+<main class="max-w-3xl mx-auto px-4 py-8 space-y-6">
+
+<!-- HERO -->
+<section class="glass p-8 text-center fade">
+  <div class="avatar w-32 h-32 mx-auto">
+    <div class="w-full h-full rounded-full flex items-center justify-center text-5xl font-bold" style="background:var(--bg1)">RR</div>
+  </div>
+  <h1 class="text-3xl sm:text-4xl font-extrabold mt-5">Rishi Yadav “Rathore”</h1>
+  <p class="mut mt-2">📸 Public Instagram Profile · 🤝 Invite &amp; Connect</p>
+  <div class="flex flex-wrap justify-center gap-3 mt-6">
+    <a href="#invite" class="btn bg-white" style="color:#7e22ce">✉️ Mujhe Invite Karein</a>
+    <a href="https://instagram.com/rishirathore908" target="_blank" rel="noopener" class="btn glass">Instagram Dekhein</a>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section class="fade">
+  <h2 class="text-xl font-bold mb-3">🔗 Mere Social Accounts</h2>
+  <div class="grid sm:grid-cols-3 gap-3">
+    <a href="https://instagram.com/rishirathore908" target="_blank" rel="noopener" class="glass p-5 text-center hover:scale-[1.03] transition">
+      <div class="text-3xl">📷</div><div class="font-bold mt-1">Instagram</div><div class="mut text-sm">@rishirathore908</div></a>
+    <a href="https://www.facebook.com/search/top?q=Rishi%20Yadav" target="_blank" rel="noopener" class="glass p-5 text-center hover:scale-[1.03] transition">
+      <div class="text-3xl">👍</div><div class="font-bold mt-1">Facebook</div><div class="mut text-sm">Rishi Yadav</div></a>
+    <a href="https://www.snapchat.com/add/rishirathore908" target="_blank" rel="noopener" class="glass p-5 text-center hover:scale-[1.03] transition">
+      <div class="text-3xl">👻</div><div class="font-bold mt-1">Snapchat</div><div class="mut text-sm">rishirathore908</div></a>
+  </div>
+</section>
+
+<!-- INFO -->
+<section class="glass p-6 fade">
+  <h2 class="text-xl font-bold mb-4">👤 Public Information</h2>
+  <dl class="space-y-3 text-[15px]">
+    <div class="flex gap-3"><dt class="w-28 shrink-0 mut">Naam</dt><dd class="font-semibold">Rishi Yadav “Rathore”</dd></div>
+    <div class="flex gap-3"><dt class="w-28 shrink-0 mut">Kaam</dt><dd>Public Instagram profile dikhana &amp; invite system</dd></div>
+    <div class="flex gap-3"><dt class="w-28 shrink-0 mut">Pata</dt><dd>46 Rustampur Nyori, Ambedkar Nagar, Uttar Pradesh, India</dd></div>
+    <div class="flex gap-3"><dt class="w-28 shrink-0 mut">Phone</dt><dd><a class="underline" href="tel:+919795843343">9795843343</a></dd></div>
+    <div class="flex gap-3"><dt class="w-28 shrink-0 mut">WhatsApp</dt><dd><a class="underline" target="_blank" rel="noopener" href="https://wa.me/919795843343">9795843343</a></dd></div>
+  </dl>
+  <div class="flex flex-wrap gap-3 mt-5">
+    <a href="tel:+919795843343" class="btn bg-white" style="color:#7e22ce">📞 Call Karein</a>
+    <a href="https://wa.me/919795843343" target="_blank" rel="noopener" class="btn" style="background:#16a34a;color:#fff">💬 WhatsApp</a>
+  </div>
+</section>
+
+<!-- INVITE -->
+<section id="invite" class="glass p-6 fade">
+  <h2 class="text-xl font-bold mb-4">🎉 Invite System</h2>
+  <div class="flex gap-2 mb-5 p-1 rounded-xl" style="background:var(--inp)">
+    <button class="tab active flex-1 rounded-lg py-2 font-semibold" data-t="p1">Mujhe Invite Karein</button>
+    <button class="tab flex-1 rounded-lg py-2 font-semibold" data-t="p2">Main Invite Karunga</button>
+  </div>
+
+  <!-- Panel 1 -->
+  <div id="p1" class="space-y-3">
+    <input id="n1" class="inp" placeholder="Aapka naam" maxlength="60">
+    <input id="ph1" class="inp" placeholder="Aapka phone / contact" maxlength="20" inputmode="tel">
+    <select id="ev1" class="inp">
+      <option>Birthday Party</option><option>Shaadi / Function</option><option>Meetup / Event</option><option>Collab / Work</option><option>Dusra</option>
+    </select>
+    <input id="dt1" type="date" class="inp">
+    <textarea id="m1" rows="3" class="inp" placeholder="Event ki details / message" maxlength="400"></textarea>
+    <button id="send1" class="btn w-full" style="background:#16a34a;color:#fff">💬 WhatsApp par Invite Bhejein</button>
+    <p id="s1" class="text-sm mut min-h-[1.2rem]"></p>
+  </div>
+
+  <!-- Panel 2 -->
+  <div id="p2" class="space-y-3 hidden">
+    <input id="n2" class="inp" placeholder="Dost ka naam" maxlength="60">
+    <input id="ph2" class="inp" placeholder="Dost ka WhatsApp number (e.g. 9876543210)" maxlength="15" inputmode="tel">
+    <textarea id="m2" rows="3" class="inp" maxlength="400"></textarea>
+    <button id="send2" class="btn w-full" style="background:#16a34a;color:#fff">📤 WhatsApp par Invite Bhejein</button>
+    <div class="grid grid-cols-2 gap-3">
+      <button id="share" class="btn bg-white" style="color:#7e22ce">🔗 Share</button>
+      <button id="copy" class="btn glass">📋 Link Copy</button>
+    </div>
+    <p id="s2" class="text-sm mut min-h-[1.2rem]"></p>
+
+    <div class="pt-3 border-t" style="border-color:var(--bd)">
+      <div class="font-semibold mb-2">👥 Meri Invite List (is device par)</div>
+      <ul id="list" class="space-y-2 text-sm"></ul>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center mut text-sm pb-6">© <span id="yr"></span> Rishi Yadav “Rathore” · Made with ❤️</footer>
+</main>
+
+<script>
+const $=id=>document.getElementById(id);
+const PHONE='919795843343';
+$('yr').textContent=new Date().getFullYear();
+
+// tabs
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));
+  ['p1','p2'].forEach(p=>$(p).classList.toggle('hidden',p!==b.dataset.t));
+});
+
+// Invite me
+$('send1').onclick=()=>{
+  const n=$('n1').value.trim();
+  if(!n){$('s1').textContent='Kripya apna naam likhein.';return}
+  const txt=`Namaste Rishi ji! 🙏\nMera naam ${n} hai.\nEvent: ${$('ev1').value}\nDate: ${$('dt1').value||'Tay nahi'}\nContact: ${$('ph1').value||'-'}\nDetails: ${$('m1').value||'-'}\n\nMain aapko invite karna chahta/chahti hoon.`;
+  window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(txt)}`,'_blank');
+  $('s1').textContent='WhatsApp khul raha hai… message bhej dein ✅';
+};
+
+// Invite friends
+const site=()=>location.href.split('#')[0];
+$('m2').value='Namaste! Rishi Yadav “Rathore” ki website dekhein aur unke saath connect karein 🎉';
+function store(){try{return JSON.parse(localStorage.getItem('inv')||'[]')}catch(e){return[]}}
+function save(a){try{localStorage.setItem('inv',JSON.stringify(a))}catch(e){}}
+function render(){
+  const a=store(),ul=$('list');ul.innerHTML='';
+  if(!a.length){ul.innerHTML='<li class="mut">Abhi koi invite nahi bheja.</li>';return}
+  a.forEach(x=>{const li=document.createElement('li');li.className='flex justify-between rounded-lg px-3 py-2';li.style.background='var(--inp)';
+    const s=document.createElement('span');s.textContent=x.n+' · '+x.p;const t=document.createElement('span');t.className='mut';t.textContent=x.d;
+    li.append(s,t);ul.appendChild(li)});
+}
+$('send2').onclick=()=>{
+  const n=$('n2').value.trim(),p=$('ph2').value.replace(/\D/g,'');
+  if(!n||p.length<10){$('s2').textContent='Naam aur sahi number daalein.';return}
+  const num=p.length===10?'91'+p:p;
+  const txt=`Hi ${n}! ${$('m2').value}\n${site()}`;
+  window.open(`https://wa.me/${num}?text=${encodeURIComponent(txt)}`,'_blank');
+  const a=store();a.unshift({n,p,d:new Date().toLocaleDateString('en-IN')});save(a.slice(0,20));render();
+  $('s2').textContent='Invite taiyar ✅';$('n2').value='';$('ph2').value='';
+};
+$('share').onclick=async()=>{
+  try{ if(navigator.share){await navigator.share({title:'Rishi Rathore',text:$('m2').value,url:site()})}
+  else{await navigator.clipboard.writeText(site());$('s2').textContent='Link copy ho gaya ✅'} }catch(e){}
+};
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText(site());$('s2').textContent='Link copy ho gaya ✅'}
+  catch(e){$('s2').textContent='Copy nahi hua, address bar se link lein.'}
+};
+render();
+</script>
+</body>
+</html>
